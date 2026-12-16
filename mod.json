@@ -1,0 +1,31 @@
+{
+    "geode": "6.1.0",
+    "gd": { "win": "2.2091" },
+    "id": "daniel.custom-death-sound",
+    "name": "Custom Death Sound",
+    "version": "v1.0.0",
+    "developer": "Daniel",
+    "description": "Replace the death sound with any audio file.",
+    "settings": {
+        "death-sound": {
+            "type": "file",
+            "name": "Death Sound",
+            "description": "Pick an mp3, ogg, wav or flac file.",
+            "default": "",
+            "control": {
+                "dialog": "open",
+                "filters": [
+                    { "description": "Audio", "files": ["*.mp3", "*.ogg", "*.wav", "*.flac"] }
+                ]
+            }
+        },
+        "volume": {
+            "type": "float",
+            "name": "Volume",
+            "description": "1.0 = full volume.",
+            "default": 1.0,
+            "min": 0.0,
+            "max": 2.0
+        }
+    }
+}
