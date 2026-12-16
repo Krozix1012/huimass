@@ -1,0 +1,14 @@
+name: Build Geode Mod
+on:
+  workflow_dispatch:
+  push:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: geode-sdk/build-geode-mod@main
+        with:
+          combine: true
+          target: Win64
